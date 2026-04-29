@@ -1,0 +1,54 @@
+DEMO VIDEO SCRIPT - Eye Disease Classification
+KaggleHacX'26 Hackathon Submission
+Duration: ~2 minutes
+================================================
+
+[0:00 - 0:15] INTRODUCTION
+----------------------------
+"Hello! We are presenting our solution for the KaggleHacX'26 
+Eye Disease Classification challenge. Our goal is to accurately 
+classify retinal fundus images into four categories: cataract, 
+diabetic retinopathy, glaucoma, and normal."
+
+[0:15 - 0:35] PROBLEM STATEMENT
+----------------------------
+"Early detection of eye diseases is critical for preventing 
+vision loss. Manual screening by ophthalmologists is 
+time-consuming and not scalable. Our AI-powered solution 
+automates this process using deep learning, enabling fast and 
+accurate diagnosis from retinal images."
+
+[0:35 - 1:00] APPROACH & MODEL
+----------------------------
+"We compared three architectures: EfficientNetB0, ResNet50, 
+and a custom CNN baseline. Our best model uses EfficientNetB0 
+with ImageNet transfer learning, followed by fine-tuning of 
+the top layers. We applied data augmentation including rotation, 
+flipping, zoom, and brightness adjustments to improve 
+generalization."
+
+[1:00 - 1:20] TRAINING & EVALUATION
+----------------------------
+"The dataset of ~4,200 images was split 70/15/15 into train, 
+validation, and test sets. We used callbacks for early stopping 
+and learning rate scheduling. Our best model achieved strong 
+F1-scores across all four classes, with detailed results shown 
+in our confusion matrix and classification report."
+
+[1:20 - 1:45] LIVE DEMO
+----------------------------
+"Let me show you our Streamlit demo application. A user uploads 
+a retinal image, and within seconds the model predicts the 
+disease category with a confidence score. The interface shows 
+probabilities for all classes, making it transparent and 
+interpretable for clinicians."
+
+[1:45 - 2:00] CONCLUSION
+----------------------------
+"Our solution demonstrates that transfer learning with 
+EfficientNetB0 is highly effective for retinal disease 
+classification. The model is lightweight, fast, and deployable 
+as a web application. Thank you for reviewing our submission."
+
+================================================
+END OF SCRIPT
